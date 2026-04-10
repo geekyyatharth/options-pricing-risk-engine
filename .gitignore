@@ -26,3 +26,5 @@ Thumbs.db
 *.pkl
 *.h5
 *.parquet
+.claude/
+*.html
